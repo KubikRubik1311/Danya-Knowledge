@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Danya GPT plain-text knowledge format",
+  "description": "Одна запись на строку в формате «понятие - значение».",
+  "type": "object",
+  "required": ["term", "definition"],
+  "properties": {
+    "term": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Название понятия."
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Краткое и точное значение понятия."
+    }
+  },
+  "additionalProperties": false
+}
