@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "language": "ru",
+  "format": "plain_text_word_dash_definition",
+  "separator": " - ",
+  "files": [
+    {
+      "path": "knowledge/concepts_001.txt",
+      "concepts": 123,
+      "group": "general_science_and_foundations"
+    },
+    {
+      "path": "knowledge/concepts_002.txt",
+      "concepts": 108,
+      "group": "general_science_and_foundations"
+    }
+  ],
+  "published_concepts": 231,
+  "target_concepts": 3000
+}
