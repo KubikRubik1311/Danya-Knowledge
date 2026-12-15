@@ -13,8 +13,13 @@
       "path": "knowledge/concepts_002.txt",
       "concepts": 108,
       "group": "general_science_and_foundations"
+    },
+    {
+      "path": "knowledge/concepts_003.txt",
+      "concepts": 106,
+      "group": "general_science_and_foundations"
     }
   ],
-  "published_concepts": 231,
+  "published_concepts": 337,
   "target_concepts": 3000
 }
