@@ -23,8 +23,13 @@
       "path": "knowledge/concepts_004.txt",
       "concepts": 61,
       "group": "general_science_and_foundations"
+    },
+    {
+      "path": "knowledge/concepts_005.txt",
+      "concepts": 99,
+      "group": "biology_and_ecology"
     }
   ],
-  "published_concepts": 398,
+  "published_concepts": 497,
   "target_concepts": 3000
 }
