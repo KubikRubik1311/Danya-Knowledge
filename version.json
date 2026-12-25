@@ -1,11 +1,11 @@
 {
   "product": "Danya GPT Knowledge",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "schema_version": "1.0",
   "language": "ru",
   "updated_at": "2026-12-26",
   "target_concepts": 3000,
-  "published_concepts": 398,
+  "published_concepts": 497,
   "manifest": "manifest.json",
-  "notes": "Добавлена четвёртая часть: 61 новое понятие."
+  "notes": "Добавлен пятый набор: биология, фотосинтез и экология."
 }
