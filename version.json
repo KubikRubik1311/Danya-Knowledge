@@ -1,11 +1,11 @@
 {
   "product": "Danya GPT Knowledge",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "schema_version": "1.0",
   "language": "ru",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-26",
   "target_concepts": 3000,
-  "published_concepts": 337,
+  "published_concepts": 398,
   "manifest": "manifest.json",
-  "notes": "Добавлена третья часть понятий."
+  "notes": "Добавлена четвёртая часть: 61 новое понятие."
 }
