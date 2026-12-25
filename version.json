@@ -1,11 +1,11 @@
 {
   "product": "Danya GPT Knowledge",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "schema_version": "1.0",
   "language": "ru",
   "updated_at": "2026-12-26",
   "target_concepts": 3000,
-  "published_concepts": 497,
+  "published_concepts": 590,
   "manifest": "manifest.json",
-  "notes": "Добавлен пятый набор: биология, фотосинтез и экология."
+  "notes": "Добавлен шестой набор: математика, физика, химия, география, астрономия и русский язык."
 }
