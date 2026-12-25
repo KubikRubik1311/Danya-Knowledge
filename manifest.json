@@ -31,10 +31,10 @@
     },
     {
       "path": "knowledge/concepts_006.txt",
-      "concepts": 93,
-      "group": "mathematics_physics_chemistry_geography_astronomy_language"
+      "concepts": 151,
+      "group": "mathematics_and_general_school_topics"
     }
   ],
-  "published_concepts": 590,
+  "published_concepts": 648,
   "target_concepts": 3000
 }
