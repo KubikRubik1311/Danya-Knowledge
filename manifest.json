@@ -33,8 +33,13 @@
       "path": "knowledge/concepts_006.txt",
       "concepts": 151,
       "group": "mathematics_and_general_school_topics"
+    },
+    {
+      "path": "knowledge/concepts_007.txt",
+      "concepts": 50,
+      "group": "history_geography_and_biology"
     }
   ],
-  "published_concepts": 648,
+  "published_concepts": 698,
   "target_concepts": 3000
 }
